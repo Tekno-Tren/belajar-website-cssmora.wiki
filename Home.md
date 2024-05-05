@@ -15,22 +15,20 @@ Selain itu, terdapat materi Pengetahuan Dasar yang dapat menjadi panduan dalam b
 Kelas ini ditujukan untuk yang ingin membuat website sederhana dengan fungsi yang statis dan dengan kustomisasi yang tidak terlalu banyak.
 
 ### Daftar Materi
-- [HTML, CSS](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Beginner-1-HTML-dan-CSS)
-- [Wordpress](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Beginner-2-Wordpress)
+- [Instalasi Wordpress](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Beginner-1-Instalasi-Wordpress)
+- [Dasar-Dasar Wordpress](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Beginner-2-Dasar-Dasar-Wordpress)
 
 ### Daftar Tugas
-- [Assignment 1](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Beginner-Assignment-1)
+- 
 
 ## Kelas Advanced
 Kelas ini ditujukan untuk yang ingin mendalami website yang lebih kompleks dan dengan fungsi yang lebih lengkap dan fleksibel untuk diubah.
 
 ### Daftar Materi
 - [HTML, CSS, Javascript](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Advanced-1-HTML,-CSS,-Javascript)
-- [PHP](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Advanced-2-PHP)
-- [Git Github dan Bootstraps](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Advanced-3-Git-Github-dan-Bootstrap)
-- [Advancing Bootstrap, Perkenalan Laravel](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Advanced-4-Advancing-Bootstrap-dan-Dasar-Laravel)
+- [Git Github dan Bootstraps](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Advanced-2-Git-Github-dan-Bootstrap)
+- [PHP](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Advanced-3-PHP)
+- 
 
 ### Daftar Tugas
-- [Assignment 1](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Advanced-Assignment-1)
-- [Assignment 2](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Advanced-Assignment-2)
-- [Assignment 3](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Advanced-Assignment-3)
+- 
