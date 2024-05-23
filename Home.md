@@ -25,7 +25,7 @@ Kelas ini ditujukan untuk yang ingin membuat website sederhana dengan fungsi yan
 Kelas ini ditujukan untuk yang ingin mendalami website yang lebih kompleks dan dengan fungsi yang lebih lengkap dan fleksibel untuk diubah.
 
 ### Daftar Materi
-- [HTML, CSS, Javascript](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Advanced-1-HTML,-CSS,-Javascript)
+- [HTML, CSS, Javascript](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Advanced-1-HTML-dan-CSS)
 - [Git Github dan Bootstraps](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Advanced-2-Git-Github-dan-Bootstrap)
 - [PHP](https://github.com/Tekno-Tren/belajar-website-cssmora/wiki/Advanced-3-PHP)
 - 
